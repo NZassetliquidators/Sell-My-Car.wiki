@@ -1,4 +1,3 @@
-![car dealer](https://www.canva.com/design/DAGQI1gUXEY/XmsW0_1iPP0Ox7YNU-Fp-g/edit?utm_content=DAGQI1gUXEY&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 When looking for the right [car dealer in New Zealand](https://nzassetliquidators.com/), you want to ensure you make the best choice for your specific needs. Whether you’re buying, selling, or looking for specialized services, this guide covers essential information and services provided by car dealers throughout New Zealand. From Buy and Sell Vehicles to Fleet Vehicle Sales and Brokerage Services, [New Zealand car dealerships](https://nzassetliquidators.com/about/) offer a wide range of services tailored to your needs.
 
 ## Why Choose a Car Dealer?
@@ -54,4 +53,3 @@ If you’re dealing with high-value assets or businesses, some car dealerships p
 Choosing the right car dealer in New Zealand can save you time, money, and effort. Whether you're looking to [Sell My Car](https://www.google.com/maps?cid=11391042070172562815), Get Cash for My Assets, or need Wreck and Scrap Car Services, reputable dealerships offer a wide array of solutions tailored to individual and business needs. With services ranging from Fleet Vehicle Sales to Professional Photography and [Brokerage Services](https://www.google.com/maps?cid=11391042070172562815), car dealers are an indispensable part of New Zealand's automotive industry.
 
 A trustworthy car dealer can make the process as seamless as possible for anyone looking to buy, sell, or manage a vehicle in New Zealand.
-`<iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d6422620.548263052!2d174.9090145!3d-38.1856244!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2af3270a0176f085%3A0x9e151c69162a757f!2sNZ%20Asset%20Liquidators!5e0!3m2!1sen!2sph!4v1725774103340!5m2!1sen!2sph" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>`
